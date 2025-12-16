@@ -1,4 +1,4 @@
-Welcome to the ayra-card-wg wiki!
+Welcome to the Ayra Card Working Group wiki!
 
 
 Key Pages:
